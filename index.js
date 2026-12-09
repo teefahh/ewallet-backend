@@ -28,7 +28,10 @@ const allowedOrigins = [
   "https://e-wallet-fe-302717077924.us-central1.run.app",
 ];
 
-const secret = "ewallet-sdlc-operxxx5002";
+const secret = process.env.JWT_SECRET;
+if (!secret) {
+  throw new Error("JWT_SECRET environment variable is not set");
+}
 
 // Configure CORS options
 var corsOptions = {

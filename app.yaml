@@ -12,10 +12,11 @@ resources:
   cpu: 1
   memory_gb: 0.5
   disk_size_gb: 10
+# Sensitive values (DB_HOST, DB_PASSWORD, JWT_SECRET) are not stored in this file.
+# Supply them at deploy time, e.g. from Google Secret Manager or a local .env file
+# that is excluded from version control. See .env.example.
 env_variables:
-  DB_HOST: 34.134.89.80
   DB_NAME: postgres
-  DB_PASSWORD: HealthWwPgwW615!
   DB_PORT: 5432
   DB_USER: postgres
   NODE_ENV: production
